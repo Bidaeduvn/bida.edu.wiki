@@ -1,0 +1,3 @@
+Việc tra cứu điểm thi cử, xét tuyển đã trở nên phổ biến trong những năm gần đây. Điều này giúp các thí sinh có thể nắm bắt kết quả của mình một cách nhanh chóng và chính xác. Đồng thời, cũng giúp các nhà trường công bố điểm thi một cách thuận tiện hơn. Trong bài viết này, chúng ta sẽ tìm hiểu về các phương pháp tra cứu điểm thi phổ biến hiện nay và cách thức thực hiện để đảm bảo tính dễ dàng và an toàn.
+
+[https://bida.edu.vn/tra-cuu-diem-giai-phap-de-dang-va-an-toan-cho-thi-sinh/](https://bida.edu.vn/tra-cuu-diem-giai-phap-de-dang-va-an-toan-cho-thi-sinh/)
