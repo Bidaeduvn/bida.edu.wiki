@@ -1,0 +1,3 @@
+Kỳ thi THPT quốc gia 2023 đã kết thúc thành công tốt đẹp. Các thí sinh đang nóng lòng chờ đợi kết quả để chuẩn bị cho kỳ tuyển sinh đại học và cao đẳng sắp tới. Vì vậy, việc tra cứu điểm thi THPT quốc gia 2023 trở thành mối quan tâm hàng đầu của các bạn học sinh và phụ huynh.
+
+[https://bida.edu.vn/tra-cuu-diem-thi-thpt-quoc-gia-2023-nhanh-chong-va-chinh-xac-tai-dau/](https://bida.edu.vn/tra-cuu-diem-thi-thpt-quoc-gia-2023-nhanh-chong-va-chinh-xac-tai-dau/)
