@@ -1,0 +1,3 @@
+Bạn là học sinh lớp 9 và đang chuẩn bị cho kỳ thi tuyển sinh lớp 10? Bạn đang loay hoay không biết cách tra cứu điểm thi tuyển sinh lớp 10 của mình? Đừng lo, bài viết này sẽ hướng dẫn bạn cách tra cứu điểm thi tuyển sinh lớp 10 một cách đơn giản và nhanh chóng. Hãy cùng tìm hiểu ngay!
+
+[https://bida.edu.vn/tra-cuu-diem-thi-tuyen-sinh-lop-10/](https://bida.edu.vn/tra-cuu-diem-thi-tuyen-sinh-lop-10/)
