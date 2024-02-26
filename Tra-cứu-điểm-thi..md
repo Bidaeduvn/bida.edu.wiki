@@ -1,0 +1,2 @@
+Điểm thi là một trong những yếu tố quan trọng đánh giá năng lực và thành tích học tập của học sinh. Vì vậy, việc tra cứu điểm thi là điều cần thiết để học sinh và phụ huynh có thể biết được kết quả của bản thân và có thể đưa ra các biện pháp cải thiện trong học tập. Trong bài viết này, chúng ta sẽ cùng tìm hiểu về cách tra cứu điểm thi vào lớp 10, điểm thi TOEIC và một số kỳ thi quan trọng khác.
+[https://bida.edu.vn/tra-cuu-diem-thi/](https://bida.edu.vn/tra-cuu-diem-thi/)
