@@ -1,0 +1,2 @@
+Kỳ thi tuyển sinh vào lớp 10 năm học 2023-2024 đã chính thức khép lại. Những ngày này, các sĩ tử đang rất háo hức và nóng lòng mong chờ điểm thi để cân nhắc đến hướng đi phù hợp cho bản thân, lựa chọn ngôi trường mà mình muốn theo học. Dưới đây là một số thông tin hướng dẫn tra cứu điểm thi vào lớp 10 năm 2023 tại một số tỉnh thành trên cả nước.
+[https://bida.edu.vn/tra-cuu-diem-thi-vao-lop-10-nam-2023/](https://bida.edu.vn/tra-cuu-diem-thi-vao-lop-10-nam-2023/)
