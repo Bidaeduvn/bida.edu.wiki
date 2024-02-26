@@ -1,0 +1,2 @@
+Bạn là phụ huynh hoặc học sinh lớp 7 đang tìm kiếm cách tra cứu điểm thi trên hệ thống VNedu của Sở Giáo dục và Đào tạo Nam Định? Bài viết này sẽ hướng dẫn bạn chi tiết về cách tra cứu điểm lớp 7 trên VNedu Nam Định, từ đó giúp bạn có thể nhanh chóng xem kết quả học tập của mình.
+[https://bida.edu.vn/tra-cuu-diem-lop-7-tren-vnedu-nam-dinh/](https://bida.edu.vn/tra-cuu-diem-lop-7-tren-vnedu-nam-dinh/)
