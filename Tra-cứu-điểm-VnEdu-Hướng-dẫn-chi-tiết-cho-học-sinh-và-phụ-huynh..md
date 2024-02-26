@@ -1,0 +1,3 @@
+VnEdu là nền tảng giáo dục trực tuyến hàng đầu Việt Nam, được phát triển bởi Bộ Giáo dục và Đào tạo Việt Nam. Nền tảng này cung cấp các dịch vụ học tập trực tuyến cho học sinh, giáo viên và phụ huynh, nhằm nâng cao chất lượng giáo dục và tạo môi trường học tập hiện đại, hiệu quả. Một trong những tính năng nổi bật của VnEdu là khả năng tra cứu điểm, giúp học sinh và phụ huynh có thể theo dõi kết quả học tập của con em mình một cách dễ dàng và thuận tiện. Trong bài viết này, chúng ta sẽ tìm hiểu chi tiết về cách tra cứu điểm VnEdu và những thông tin cần biết khi sử dụng nền tảng này.
+
+[https://bida.edu.vn/tra-cuu-diem-vnedu-huong-dan-chi-tiet-cho-hoc-sinh-va-phu-huynh/](https://bida.edu.vn/tra-cuu-diem-vnedu-huong-dan-chi-tiet-cho-hoc-sinh-va-phu-huynh/)
