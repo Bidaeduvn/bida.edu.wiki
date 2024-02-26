@@ -1,0 +1,2 @@
+Edu Tra Cứu Điểm là hệ thống tra cứu điểm thi trực tuyến được phát triển bởi Bộ Giáo dục và Đào tạo Việt Nam. Hệ thống này cung cấp dịch vụ tra cứu điểm thi cho các kỳ thi do Bộ Giáo dục và Đào tạo tổ chức, bao gồm Kỳ thi tốt nghiệp trung học phổ thông quốc gia, Kỳ thi tuyển sinh đại học, cao đẳng và nhiều kỳ thi khác.
+[https://bida.edu.vn/edu-tra-cuu-diem-nen-tang-tra-cuu-diem-thi-truc-tuyen-hang-dau-viet-nam/](https://bida.edu.vn/edu-tra-cuu-diem-nen-tang-tra-cuu-diem-thi-truc-tuyen-hang-dau-viet-nam/)
