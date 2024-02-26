@@ -1,0 +1,2 @@
+Kỳ thi tuyển sinh lớp 10 năm 2023 đang đến gần và các thí sinh, phụ huynh chắc hẳn đang rất háo hức chờ đợi kết quả thi. Để giúp các bạn tra cứu điểm thi một cách dễ dàng và nhanh chóng, chúng tôi xin hướng dẫn chi tiết cách tra cứu điểm thi tuyển sinh lớp 10 năm 2023.
+[https://bida.edu.vn/tra-cuu-diem-thi-tuyen-sinh-lop-10-nam-2023/](https://bida.edu.vn/tra-cuu-diem-thi-tuyen-sinh-lop-10-nam-2023/)
