@@ -1,0 +1,2 @@
+Năm 2024 theo lịch Âm bắt đầu từ ngày 10 tháng 2 năm 2023 và kết thúc vào ngày 28 tháng 1 năm 2025. Đây là năm Giáp Thìn, năm con Rồng trong chu kỳ 60 năm của lịch Âm. Theo truyền thống, người ta tin rằng những người sinh vào năm Giáp Thìn thường có tính cách mạnh mẽ, thông minh và sáng tạo. Năm 2024 được dự đoán là một năm đầy thử thách và cơ hội cho những ai sinh vào năm này.
+[https://bida.edu.vn/lich-am-2024-tong-quan-ve-nam-giap-thin/](https://bida.edu.vn/lich-am-2024-tong-quan-ve-nam-giap-thin/)
