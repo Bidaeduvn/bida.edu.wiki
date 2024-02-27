@@ -1,0 +1,2 @@
+Năm 2024 sẽ là một năm đặc biệt với người dân Việt Nam khi Tết Âm Lịch rơi vào năm Quý Mão (hay còn gọi là năm Mèo). Đây là một trong những năm có ý nghĩa đặc biệt trong chu kỳ 12 năm của lịch Âm, được xem là năm may mắn và hứa hẹn nhiều điều tốt đẹp. Vậy Tết Âm Lịch 2024 sẽ diễn ra vào ngày nào? Nghỉ bao nhiêu ngày? Thời tiết như thế nào? Hãy cùng tìm hiểu chi tiết trong bài viết này.
+[https://bida.edu.vn/tet-am-lich-2024-ngay-nghi-va-thoi-tiet/](https://bida.edu.vn/tet-am-lich-2024-ngay-nghi-va-thoi-tiet/)
