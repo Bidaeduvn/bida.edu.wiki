@@ -1,0 +1,2 @@
+Lịch âm là một loại lịch dựa trên thời gian Trái Đất quay quanh Mặt Trời và thời gian Trái Đất quay quanh trục của nó. Đây là loại lịch được sử dụng rộng rãi ở nhiều nước châu Á, trong đó có Việt Nam. Với sự phát triển của công nghệ, ngày nay lịch âm đã được tích hợp vào các thiết bị di động và trở thành một phần không thể thiếu trong cuộc sống hàng ngày của người dân Việt Nam.
+[https://bida.edu.vn/lich-am-2024-tim-hieu-ve-lich-am-va-nhung-dieu-thu-vi-ve-nam-giap-thin/](https://bida.edu.vn/lich-am-2024-tim-hieu-ve-lich-am-va-nhung-dieu-thu-vi-ve-nam-giap-thin/)
