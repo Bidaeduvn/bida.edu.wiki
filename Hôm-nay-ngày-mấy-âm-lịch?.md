@@ -1,0 +1,2 @@
+Trong cuộc sống hằng ngày, bên cạnh việc sử dụng lịch dương, nhiều người còn quan tâm đến lịch âm. Lịch âm là loại lịch được tính toán dựa trên chu kỳ của Mặt Trăng. Vì vậy, ngày âm lịch sẽ thay đổi liên tục trong một tháng. Để biết hôm nay là ngày mấy âm lịch, bạn có thể sử dụng công cụ tra cứu ngày âm lịch trực tuyến hoặc tham khảo các cuốn lịch vạn niên.
+[https://bida.edu.vn/hom-nay-ngay-may-am-lich/](https://bida.edu.vn/hom-nay-ngay-may-am-lich/)
