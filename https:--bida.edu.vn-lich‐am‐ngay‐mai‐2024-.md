@@ -1,0 +1,2 @@
+Ngày mai là ngày nào theo lịch âm luôn là điều được nhiều người quan tâm. Bởi theo quan niệm của người Việt Nam, lịch âm là hệ thống lịch thiên văn truyền thống được sử dụng để xác định thời gian trong năm, bao gồm ngày tháng và các sự kiện thiên văn quan trọng liên quan đến chu kỳ mặt trăng, mặt trời và các ngôi sao.
+[https://bida.edu.vn/lich-am-ngay-mai-2024/](https://bida.edu.vn/lich-am-ngay-mai-2024/)
