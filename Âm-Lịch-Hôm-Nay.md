@@ -1,0 +1,2 @@
+Âm lịch là loại lịch dựa trên chu kỳ quay của Mặt Trăng quanh Trái Đất. Một tháng âm lịch thường kéo dài khoảng 29 hoặc 30 ngày. Âm lịch được sử dụng rộng rãi ở nhiều quốc gia trên thế giới, bao gồm cả Việt Nam. Trong bài viết này, chúng ta sẽ tìm hiểu về âm lịch hôm nay và cách tra cứu ngày âm lịch chính xác và chi tiết nhất.
+[https://bida.edu.vn/am-lich-hom-nay/](https://bida.edu.vn/am-lich-hom-nay/)
