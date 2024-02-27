@@ -1,0 +1,2 @@
+Lịch âm xem bói tử vi và phong thủy số là hai phương pháp chiêm tinh học cổ xưa có nguồn gốc từ Trung Quốc. Đây là những công cụ hữu ích để dự đoán vận mệnh, tính cách và tương lai của con người. Theo quan niệm dân gian, việc áp dụng lịch âm và phong thủy số sẽ giúp chúng ta tìm ra những giải pháp tối ưu để cân bằng năng lượng trong cuộc sống và mang lại may mắn, thành công.
+[https://bida.edu.vn/lich-am-xem-boi-tu-vi-va-phong-thuy-so-binh-giai-nhung-bi-an-cua-cuoc-song/](https://bida.edu.vn/lich-am-xem-boi-tu-vi-va-phong-thuy-so-binh-giai-nhung-bi-an-cua-cuoc-song/)
