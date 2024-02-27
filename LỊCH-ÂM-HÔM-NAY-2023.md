@@ -1,0 +1,2 @@
+Lịch âm là một hệ thống tính thời gian dựa trên chu kỳ quay của Mặt Trăng quanh Trái Đất. Lịch âm được sử dụng rộng rãi ở Việt Nam và một số nước châu Á khác. Lịch âm hôm nay là ngày 15 tháng 3 năm Nhâm Dần (tức ngày 11 tháng 4 năm 2023).
+[https://bida.edu.vn/lich-am-hom-nay-2023/](https://bida.edu.vn/lich-am-hom-nay-2023/)
