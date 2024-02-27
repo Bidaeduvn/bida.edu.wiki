@@ -1,0 +1,2 @@
+Lịch âm năm 2023, hay còn được gọi là lịch âm dương hoặc lịch Mặt Trăng, là một loại lịch dựa trên chu kỳ tuần hoàn của Mặt Trăng quanh Trái Đất. Với sự phát triển của công nghệ và khoa học, ngày nay chúng ta có thể dễ dàng truy cập vào các lịch âm để biết được ngày, tháng, năm theo lịch âm. Trong bài viết này, chúng ta sẽ cùng tìm hiểu về lịch âm năm 2023 và những thông tin quan trọng liên quan đến nó.
+[https://bida.edu.vn/lich-am-nam-2023-tat-tan-tat-thong-tin-ban-can-biet/](https://bida.edu.vn/lich-am-nam-2023-tat-tan-tat-thong-tin-ban-can-biet/)
