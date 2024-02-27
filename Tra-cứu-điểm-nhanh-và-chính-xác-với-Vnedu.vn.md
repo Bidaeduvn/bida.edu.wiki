@@ -1,0 +1,2 @@
+VNEDU là cổng thông tin điện tử chính thức của Bộ Giáo dục và Đào tạo (GD&ĐT), là đơn vị quản lý, công bố điểm thi, cung cấp thông tin tuyển sinh đại học, cao đẳng, dạy nghề và các thông tin giáo dục khác. Vậy tra cứu điểm thi THPT Quốc gia 2021 chính thức trên VNEDU tại địa chỉ https://vnedu.vn/ như thế nào? Mời các bạn cùng tìm hiểu trong bài viết dưới đây!
+[https://bida.edu.vn/tra-cuu-diem-nhanh-va-chinh-xac-voi-vnedu-vn/](https://bida.edu.vn/tra-cuu-diem-nhanh-va-chinh-xac-voi-vnedu-vn/)
